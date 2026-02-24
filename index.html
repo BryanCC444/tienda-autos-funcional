@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda de Autos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>🚗 AutoMarket</h1>
+        <p>Encuentra tu próximo auto</p>
+    </header>
+
+    <section class="filtros">
+        <input type="text" id="busqueda" placeholder="Buscar por marca o modelo">
+
+        <input type="number" id="precioMin" placeholder="Precio mínimo">
+        <input type="number" id="precioMax" placeholder="Precio máximo">
+
+        <button onclick="filtrarAutos()">Buscar</button>
+    </section>
+
+    <section id="resultados" class="autos-container">
+        <!-- Aquí se mostrarán los autos -->
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
